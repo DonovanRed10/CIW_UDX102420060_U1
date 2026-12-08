@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interfaz web básica desarrollada con HTML5 semántico y CSS3 responsivo.">
+    <title>Desarrollo de Interfaces Web | Actividad 1.1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER: Encabezado con título y menú de navegación -->
+    <header id="inicio">
+        <div class="contenedor header-contenido">
+            <h1>Diseño y Desarrollo Web</h1>
+            <nav aria-label="Navegación principal">
+                <ul class="menu-navegacion">
+                    <li><a href="#presentacion">Presentación</a></li>
+                    <li><a href="#tabla-info">Temario y Horarios</a></li>
+                    <li><a href="#multimedia">Multimedia</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenedor">
+
+        <!-- SECCIÓN DE PRESENTACIÓN: Imagen relevante y párrafo descriptivo -->
+        <section id="presentacion" class="tarjeta-seccion presentacion-grid">
+            <div class="presentacion-imagen">
+                <!-- Puedes cambiar el src por "assets/presentacion.jpg" si usas archivo local -->
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
+                     alt="Escritorio con computadora portátil mostrando código de desarrollo web HTML5">
+            </div>
+            <div class="presentacion-texto">
+                <h2>Construcción de Interfaces Web Modernas</h2>
+                <p>
+                    El desarrollo de interfaces web parte de una estructura semántica sólida en <strong>HTML5</strong>
+                    combinada con hojas de estilo en cascada (<strong>CSS3</strong>). Comprender cómo se estructuran
+                    las etiquetas desde cero permite crear sitios accesibles, responsivos y optimizados para cualquier
+                    navegador sin depender de generadores automáticos.
+                </p>
+            </div>
+        </section>
+
+        <!-- TABLA DE INFORMACIÓN: Datos organizados -->
+        <section id="tabla-info" class="tarjeta-seccion">
+            <h2>Plan de Estudio y Módulos del Curso</h2>
+            <p>Consulta la distribución de contenidos prácticos y horarios de asesoría:</p>
+            <div class="tabla-responsiva">
+                <table>
+                    <caption>Cronograma de Aprendizaje - Unidad 1</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Módulo</th>
+                            <th scope="col">Tema Principal</th>
+                            <th scope="col">Tecnología</th>
+                            <th scope="col">Horario de Práctica</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>01</td>
+                            <td>Estructura Semántica y Accesibilidad</td>
+                            <td>HTML5</td>
+                            <td>Lunes y Miércoles (18:00 - 20:00)</td>
+                        </tr>
+                        <tr>
+                            <td>02</td>
+                            <td>Diseño Responsivo y Flexbox/Grid</td>
+                            <td>CSS3</td>
+                            <td>Martes y Jueves (18:00 - 20:00)</td>
+                        </tr>
+                        <tr>
+                            <td>03</td>
+                            <td>Formularios Interactivos y Validación</td>
+                            <td>HTML5 Forms</td>
+                            <td>Viernes (17:00 - 19:00)</td>
+                        </tr>
+                        <tr>
+                            <td>04</td>
+                            <td>Control de Versiones y Despliegue</td>
+                            <td>Git y GitHub Pages</td>
+                            <td>Sábado (10:00 - 12:00)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SECCIÓN MULTIMEDIA: Video incrustado y reproductor de audio (Ambos requeridos en rúbrica) -->
+        <section id="multimedia" class="tarjeta-seccion">
+            <h2>Recursos Multimedia de Apoyo</h2>
+            <div class="multimedia-grid">
+
+                <!-- Video incrustado -->
+                <article class="media-caja">
+                    <h3>Video Explicativo: Fundamentos HTML5</h3>
+                    <div class="video-contenedor">
+                        <iframe
+                            src="https://www.youtube.com/embed/MJkdaVFHrto"
+                            title="Tutorial de HTML5 desde cero"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </article>
+
+                <!-- Reproductor de audio -->
+                <article class="media-caja">
+                    <h3>Cápsula de Audio: Accesibilidad Web</h3>
+                    <p>Escucha este breve resumen sobre la importancia de las etiquetas semánticas:</p>
+                    <!-- Puedes cambiar el src por "assets/audio-demo.mp3" si usas archivo local -->
+                    <audio controls>
+                        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                        Tu navegador no soporta el elemento de audio HTML5.
+                    </audio>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- FORMULARIO DE CONTACTO: Validación nativa HTML5 -->
+        <section id="contacto" class="tarjeta-seccion">
+            <h2>Formulario de Contacto</h2>
+            <p>Completa los siguientes campos para enviar tus dudas o comentarios sobre el proyecto.</p>
+
+            <form action="#" method="post" class="formulario-contacto">
+                <div class="campo-grupo">
+                    <label for="nombre">Nombre completo *</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Ej. Ana López García"
+                        required
+                        minlength="3"
+                        maxlength="60">
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="correo">Correo electrónico *</label>
+                    <input
+                        type="email"
+                        id="correo"
+                        name="correo"
+                        placeholder="usuario@ejemplo.com"
+                        required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="mensaje">Mensaje *</label>
+                    <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        rows="4"
+                        placeholder="Escribe tu consulta aquí (mínimo 10 caracteres)..."
+                        required
+                        minlength="10"></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER: Pie de página con copyright y redes sociales -->
+    <footer>
+        <div class="contenedor footer-contenido">
+            <p>&copy; 2026 Desarrollo de Interfaces Web | Todos los derechos reservados.</p>
+            <ul class="redes-sociales">
+                <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="https://developer.mozilla.org/es/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+</html>
